@@ -33,6 +33,8 @@ Many Android head units can't hold a stable Bluetooth connection to the FlashPro
 3. Turn on the phone's Wi-Fi hotspot and connect the head unit to it. Set the hotspot timeout to never.
 4. On the head unit: open Gauge Relay. It detects that it's a head unit and shows the gauges.
 
+**iPhone?** The phone side has to be Android: iPhones don't let outside apps use the kind of Bluetooth the FlashPro talks over. A cheap spare Android phone works as the bridge. Leave it in the car on a charger with its hotspot on, and keep using your iPhone as normal.
+
 The phone shows a notification while it's sending. Tap **Stop** on it to shut everything down.
 
 Tips:
