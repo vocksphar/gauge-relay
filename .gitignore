@@ -1,0 +1,5 @@
+build/
+*.apk
+*.idsig
+# The release key: never publish it. Losing it means users must reinstall to update.
+signing.jks
